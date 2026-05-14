@@ -33,7 +33,6 @@ void loop() {
         String receivedData = LoRa.readString();
         Serial.println(receivedData);
 
-        // Serial.println(receivedData);
     }
     delay(2000);
 }
